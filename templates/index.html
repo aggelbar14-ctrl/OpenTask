@@ -1,0 +1,80 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#10131b">
+  <title>OpenTask — Your workspace</title>
+  <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+  <div class="app-shell">
+    <aside class="sidebar">
+      <a class="brand" href="/" aria-label="OpenTask home">
+        <span class="brand-mark">O</span>
+        <span>OpenTask</span>
+      </a>
+      <p class="nav-label">WORKSPACE</p>
+      <nav aria-label="Main navigation">
+        <a class="nav-link active" href="#"><span>◫</span> Overview</a>
+        <a class="nav-link" href="#"><span>☑</span> My tasks <small>Planned</small></a>
+        <a class="nav-link" href="#"><span>▦</span> Projects <small>Planned</small></a>
+        <a class="nav-link" href="#"><span>▤</span> Calendar <small>Planned</small></a>
+      </nav>
+      <div class="sidebar-bottom">
+        <span class="status-dot"></span>
+        <span>Early development</span>
+      </div>
+    </aside>
+
+    <main class="main-content">
+      <header class="topbar">
+        <div>
+          <p class="eyebrow">YOUR WORKSPACE</p>
+          <h1>Overview</h1>
+        </div>
+        <span class="avatar" aria-label="Local workspace">OT</span>
+      </header>
+
+      <section class="welcome">
+        <div>
+          <p class="eyebrow">WELCOME TO OPENTASK</p>
+          <h2>Make room for<br><span>what matters.</span></h2>
+          <p class="welcome-copy">A calmer place to plan projects, organize tasks, and keep moving forward.</p>
+          <span class="development-tag"><span class="status-dot"></span> Building the foundation</span>
+        </div>
+        <div class="welcome-art" aria-hidden="true">
+          <div class="orbit orbit-one"></div>
+          <div class="orbit orbit-two"></div>
+          <div class="art-card"><span>✦</span><strong>One step<br>at a time.</strong><i></i></div>
+        </div>
+      </section>
+
+      <section class="section-heading">
+        <div><p class="eyebrow">THE BIG PICTURE</p><h2>Your workspace</h2></div>
+        <span class="muted">More features are on the roadmap</span>
+      </section>
+
+      <section class="feature-grid">
+        <article class="feature-card">
+          <div class="feature-icon purple">☑</div>
+          <div><h3>Tasks</h3><p>Capture and organize the things you need to do.</p></div>
+          <span class="planned">Planned</span>
+        </article>
+        <article class="feature-card">
+          <div class="feature-icon blue">▦</div>
+          <div><h3>Projects</h3><p>Group related work and see the bigger picture.</p></div>
+          <span class="planned">Planned</span>
+        </article>
+        <article class="feature-card">
+          <div class="feature-icon green">◷</div>
+          <div><h3>Planning</h3><p>Make time for priorities and upcoming work.</p></div>
+          <span class="planned">Planned</span>
+        </article>
+      </section>
+
+      <footer>OpenTask <span>·</span> Open-source project in active development</footer>
+    </main>
+  </div>
+</body>
+</html>
